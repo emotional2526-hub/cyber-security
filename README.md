@@ -104,7 +104,7 @@ It provided hands-on experience in **system monitoring, log analysis, and securi
 
 ## Author
 
-**Shreyanka B A**
+## Shreyanka B A
 Cybersecurity Internship Assignment
 CampusPe
 
